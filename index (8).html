@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Interactive JavaScript Calculator">
+
+    <title>Interactive Calculator</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="calculator-container">
+
+        <!-- Calculator Title -->
+        <h1>JAVASCRIPT CALCULATOR</h1>
+
+        <!-- Calculator Display -->
+        <div class="display">
+
+            <div class="previous-operation" id="previous"></div>
+
+            <div class="current-operation" id="display">
+                0
+            </div>
+
+        </div>
+
+        <!-- Calculator Buttons -->
+        <div class="buttons">
+
+            <!-- First Row -->
+            <button class="clear" data-action="clear">C</button>
+            <button class="delete" data-action="delete">⌫</button>
+            <button class="operator" data-action="operator" data-value="%">%</button>
+            <button class="operator" data-action="operator" data-value="/">÷</button>
+
+            <!-- Second Row -->
+            <button data-action="number" data-value="7">7</button>
+            <button data-action="number" data-value="8">8</button>
+            <button data-action="number" data-value="9">9</button>
+            <button class="operator" data-action="operator" data-value="*">×</button>
+
+            <!-- Third Row -->
+            <button data-action="number" data-value="4">4</button>
+            <button data-action="number" data-value="5">5</button>
+            <button data-action="number" data-value="6">6</button>
+            <button class="operator" data-action="operator" data-value="-">−</button>
+
+            <!-- Fourth Row -->
+            <button data-action="number" data-value="1">1</button>
+            <button data-action="number" data-value="2">2</button>
+            <button data-action="number" data-value="3">3</button>
+            <button class="operator" data-action="operator" data-value="+">+</button>
+
+            <!-- Fifth Row -->
+            <button class="zero" data-action="number" data-value="0">0</button>
+            <button data-action="decimal">.</button>
+            <button class="equal" data-action="calculate">=</button>
+
+        </div>
+
+        <!-- Keyboard Instructions -->
+        <div class="keyboard-info">
+
+            <h3>Keyboard Shortcuts</h3>
+
+            <p>
+                Use 0-9 for numbers, + - * / for operators,
+                Enter or = to calculate, Escape to clear,
+                Backspace to delete.
+            </p>
+
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            Al-Aqsa University — Web Development 1
+        </footer>
+
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

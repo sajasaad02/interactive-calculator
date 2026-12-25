@@ -1,0 +1,221 @@
+/* ========================================
+   1. General Settings
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        #1a102b,
+        #35204d,
+        #1b1530
+    );
+    padding: 20px;
+}
+
+/* ========================================
+   2. Calculator Container
+======================================== */
+
+.calculator-container {
+    width: 100%;
+    max-width: 380px;
+    background: #241936;
+    padding: 25px;
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+    border: 1px solid #49345f;
+}
+
+/* Calculator Title */
+
+h1 {
+    text-align: center;
+    font-size: 20px;
+    color: #d9c2ff;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+/* ========================================
+   3. Calculator Display
+======================================== */
+
+.display {
+    width: 100%;
+    min-height: 90px;
+    background: #130e1c;
+    color: white;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    overflow: hidden;
+    border: 1px solid #49345f;
+}
+
+.previous-operation {
+    width: 100%;
+    min-height: 22px;
+    color: #bda6d5;
+    font-size: 15px;
+    text-align: right;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.current-operation {
+    width: 100%;
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: bold;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   4. Calculator Buttons
+======================================== */
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 60px;
+    border: none;
+    border-radius: 13px;
+    background: #392a50;
+    color: #f5edff;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #594174;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* ========================================
+   5. Special Buttons
+======================================== */
+
+.clear {
+    background: #d66b91;
+    color: white;
+}
+
+.clear:hover {
+    background: #e58baa;
+}
+
+.delete {
+    background: #a875bd;
+    color: white;
+}
+
+.delete:hover {
+    background: #bd91d0;
+}
+
+.operator {
+    background: #65458a;
+    color: white;
+}
+
+.operator:hover {
+    background: #805eaa;
+}
+
+.equal {
+    background: #b58ae5;
+    color: #211333;
+    grid-column: span 2;
+}
+
+.equal:hover {
+    background: #c9a9f0;
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+/* ========================================
+   6. Keyboard Instructions
+======================================== */
+
+.keyboard-info {
+    margin-top: 25px;
+    padding: 15px;
+    background: #30213f;
+    border-radius: 12px;
+}
+
+.keyboard-info h3 {
+    color: #d9c2ff;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.keyboard-info p {
+    color: #c2b2d4;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* ========================================
+   7. Footer
+======================================== */
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #a997bd;
+    font-size: 11px;
+}
+
+/* ========================================
+   8. Responsive Design
+======================================== */
+
+@media (max-width: 400px) {
+
+    .calculator-container {
+        padding: 18px;
+    }
+
+    button {
+        height: 55px;
+        font-size: 20px;
+    }
+
+    h1 {
+        font-size: 18px;
+    }
+
+    .current-operation {
+        font-size: 28px;
+    }
+}
